@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.renewvio",
+      "sha256_cert_fingerprints": [
+        "58:35:49:A0:FD:A6:88:BF:53:65:99:34:D6:AA:EE:A3:CA:EA:77:B1:3A:20:8A:FE:15:25:17:A6:89:DB:1C:96",
+        "34:FF:78:3D:5D:CD:24:AA:8D:63:62:FA:38:35:DB:F2:7E:B8:43:A3:8C:DE:F5:53:04:57:53:5D:CE:B5:29:C1"
+      ]
+    }
+  }
+]
